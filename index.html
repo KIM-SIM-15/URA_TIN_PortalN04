@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URA | TIN Registration Portal</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="portal.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <img src="ura-logo.png" alt="URA Logo">
+        <h1>TIN Registration Portal</h1>
+    </header>
+
+    <!-- Information Bar -->
+    <div class="info-bar">
+        Have your National ID ready before starting.
+    </div>
+
+    <main class="container">
+
+        <h2>Select Taxpayer Category</h2>
+
+        <!-- Taxpayer Type Selection -->
+        <div class="taxpayer-options">
+
+            <label class="toggle-button">
+                <input type="radio" name="taxpayerType"
+                       value="individual" checked>
+                <span>Individual Taxpayer</span>
+            </label>
+
+            <label class="toggle-button">
+                <input type="radio" name="taxpayerType"
+                       value="business">
+                <span>Business Entity</span>
+            </label>
+
+        </div>
+
+        <!-- Individual Taxpayer Form -->
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <fieldset>
+                <legend>Section A: Individual Taxpayer Details</legend>
+
+                <!-- Full Name -->
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+
+                <!-- NIN -->
+                <label for="nin">National Identification Number (NIN):</label>
+                <input type="text" id="nin" name="nin"
+                       pattern="[A-Z]{2}[A-Z0-9]{12}"
+                       maxlength="14"
+                       minlength="14"
+                       placeholder="Example: CM123456789012"
+                       title="Enter two capital letters followed by 12 letters or digits"
+                       required>
+
+                <!-- Date of Birth -->
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob">
+
+                <!-- Gender -->
+                <label>Gender:</label>
+
+                <div class="gender-options">
+                    <label>
+                        <input type="radio" name="gender" value="Male">
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </label>
+                </div>
+
+                <!-- District -->
+                <label for="district">District:</label>
+                <select id="district" name="district">
+                    <option value="">Select District</option>
+                    <option value="Kampala">Kampala</option>
+                    <option value="Wakiso">Wakiso</option>
+                    <option value="Mukono">Mukono</option>
+                    <option value="Gulu">Gulu</option>
+                    <option value="Mbarara">Mbarara</option>
+                </select>
+
+                <!-- Phone -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number" required>
+
+                <!-- Email -->
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email">
+
+                <!-- National ID Upload -->
+                <label for="nationalid">Upload National ID:</label>
+                <input type="file" id="nationalid" name="nationalid"
+                       accept=".jpg,.jpeg,.pdf">
+
+                <!-- Next Button -->
+                <button type="submit" class="next-button">
+                    Next
+                </button>
+
+            </fieldset>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Uganda Revenue Authority. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

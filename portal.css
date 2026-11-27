@@ -1,0 +1,190 @@
+
+/* General CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+/* Header */
+.header {
+    background-color: #003366;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.header img {
+    height: 100px;
+    width: auto;
+}
+
+.header h1 {
+    font-size: 28px;
+}
+
+/* Information Bar */
+.info-bar {
+    background-color: #FFB81C;
+    color: #003366;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+}
+
+/* Main Container */
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.container h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+/* Taxpayer Toggle Buttons */
+.taxpayer-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.toggle-button {
+    cursor: pointer;
+}
+
+.toggle-button input {
+    position: absolute;
+    opacity: 0;
+}
+
+.toggle-button span {
+    display: block;
+    background-color: #eeeeee;
+    color: #003366;
+    border: 2px solid #003366;
+    padding: 18px 25px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.toggle-button input:checked + span {
+    background-color: #003366;
+    color: white;
+}
+
+.toggle-button input:focus-visible + span {
+    outline: 3px solid #FFB81C;
+    outline-offset: 3px;
+}
+
+/* Fieldset */
+fieldset {
+    border: 2px solid #003366;
+    border-radius: 6px;
+    padding: 25px;
+}
+
+legend {
+    color: #003366;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Form Labels */
+form > fieldset > label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+/* Text Inputs and Select */
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+}
+
+/* Gender Options */
+.gender-options {
+    display: flex;
+    gap: 25px;
+    margin: 10px 0;
+}
+
+/* File Upload */
+input[type="file"] {
+    display: block;
+    margin-top: 10px;
+}
+
+/* Next Button */
+.next-button {
+    background-color: #003366;
+    color: white;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+.next-button:hover {
+    background-color: #FFB81C;
+    color: #003366;
+}
+
+/* Footer */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .taxpayer-options {
+        flex-direction: column;
+    }
+
+    .container {
+        margin: 15px;
+    }
+}
